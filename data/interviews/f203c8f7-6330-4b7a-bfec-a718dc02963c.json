@@ -1,0 +1,23 @@
+{
+  "id": "f203c8f7-6330-4b7a-bfec-a718dc02963c",
+  "topic": "global warming",
+  "questionCount": 4,
+  "status": "active",
+  "transcript": [],
+  "summary": null,
+  "research": {
+    "brief": "Explore global warming through concrete examples, important distinctions, surprising details, competing perspectives, and the participant's personal connection.",
+    "angles": [
+      "personal connection",
+      "specific examples",
+      "important distinctions",
+      "open questions"
+    ],
+    "sources": [],
+    "mode": "fallback"
+  },
+  "createdAt": "2026-08-20T10:09:30.771Z",
+  "completedAt": null,
+  "currentQuestion": "When you think about global warming, what specific shift in the weather or landscape of your own community first made it feel like a personal reality rather than a distant headline?",
+  "modelMode": "ai"
+}

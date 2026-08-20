@@ -1,0 +1,57 @@
+{
+  "id": "611f0795-b4a2-46a6-9668-07d8818a6d55",
+  "topic": "Yonder Romania software engenieer mid",
+  "questionCount": 4,
+  "status": "complete",
+  "transcript": [
+    {
+      "question": "To begin, what does Yonder Romania software engenieer mid mean to you, and why does it matter?",
+      "answer": "its a great position and i like the technologies",
+      "answeredAt": "2026-08-20T09:40:29.206Z"
+    },
+    {
+      "question": "You mentioned great. Can you share a concrete example that shows its impact?",
+      "answer": "i heard you guys have a good team",
+      "answeredAt": "2026-08-20T09:41:31.192Z"
+    },
+    {
+      "question": "What is the biggest opportunity you see in Yonder Romania software engenieer mid, and who benefits most?",
+      "answer": "good cv good salary",
+      "answeredAt": "2026-08-20T09:42:08.332Z"
+    },
+    {
+      "question": "What concern or trade-off should people consider when approaching Yonder Romania software engenieer mid?",
+      "answer": "i dont know",
+      "answeredAt": "2026-08-20T09:47:26.158Z"
+    }
+  ],
+  "summary": {
+    "overview": "The participant described a positive perspective on Yonder Romania software engenieer mid, combining personal observations with opportunities and trade-offs.",
+    "themes": [
+      "good",
+      "dont",
+      "great",
+      "guys"
+    ],
+    "keyPoints": [
+      "its a great position and i like the technologies",
+      "i heard you guys have a good team",
+      "good cv good salary",
+      "i dont know"
+    ],
+    "sentiment": "positive",
+    "keywords": [
+      "good",
+      "dont",
+      "great",
+      "guys",
+      "heard",
+      "its"
+    ],
+    "mode": "fallback"
+  },
+  "createdAt": "2026-08-20T09:39:46.766Z",
+  "completedAt": "2026-08-20T09:47:33.195Z",
+  "currentQuestion": null,
+  "modelMode": "fallback"
+}

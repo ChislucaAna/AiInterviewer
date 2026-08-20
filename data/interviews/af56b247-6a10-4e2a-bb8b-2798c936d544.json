@@ -1,0 +1,23 @@
+{
+  "id": "af56b247-6a10-4e2a-bb8b-2798c936d544",
+  "topic": "turtles",
+  "questionCount": 3,
+  "status": "active",
+  "transcript": [],
+  "summary": null,
+  "research": {
+    "brief": "Explore turtles through concrete examples, important distinctions, surprising details, competing perspectives, and the participant's personal connection.",
+    "angles": [
+      "personal connection",
+      "specific examples",
+      "important distinctions",
+      "open questions"
+    ],
+    "sources": [],
+    "mode": "demo"
+  },
+  "createdAt": "2026-08-20T09:54:41.401Z",
+  "completedAt": null,
+  "currentQuestion": "Which aspect of turtles interests you most - its real-world behavior, its wider significance, or your own experience with it - and what sparked that interest?",
+  "modelMode": "demo"
+}

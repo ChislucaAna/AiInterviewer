@@ -1,0 +1,29 @@
+{
+  "id": "4788b399-840c-44c1-a6aa-3bb52a0423fb",
+  "topic": "global warming",
+  "questionCount": 4,
+  "status": "active",
+  "transcript": [
+    {
+      "question": "When you think about global warming, what's a specific moment or observation in your own experience that made its reality feel most tangible to you?",
+      "answer": "these last few years summers were a lot warmer where I live",
+      "answeredAt": "2026-08-20T10:06:24.883Z"
+    }
+  ],
+  "summary": null,
+  "research": {
+    "brief": "Explore global warming through concrete examples, important distinctions, surprising details, competing perspectives, and the participant's personal connection.",
+    "angles": [
+      "personal connection",
+      "specific examples",
+      "important distinctions",
+      "open questions"
+    ],
+    "sources": [],
+    "mode": "fallback"
+  },
+  "createdAt": "2026-08-20T10:05:21.568Z",
+  "completedAt": null,
+  "currentQuestion": "When you think about those warmer summers in your area, have you noticed any changes in local plants, animals, or the timing of seasonal activities around your home?",
+  "modelMode": "ai"
+}

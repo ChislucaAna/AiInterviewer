@@ -1,0 +1,23 @@
+{
+  "id": "a6e9cf8a-f144-4894-99e9-c23b869f9658",
+  "topic": "books",
+  "questionCount": 4,
+  "status": "active",
+  "transcript": [],
+  "summary": null,
+  "research": {
+    "brief": "Explore books through concrete examples, important distinctions, surprising details, competing perspectives, and the participant's personal connection.",
+    "angles": [
+      "personal connection",
+      "specific examples",
+      "important distinctions",
+      "open questions"
+    ],
+    "sources": [],
+    "mode": "fallback"
+  },
+  "createdAt": "2026-08-20T10:12:10.764Z",
+  "completedAt": null,
+  "currentQuestion": "Can you describe a specific book that reshaped the way you think about storytelling—perhaps one with an unusual structure or perspective—and explain why that particular reading experience remains meaningful to you?",
+  "modelMode": "ai"
+}

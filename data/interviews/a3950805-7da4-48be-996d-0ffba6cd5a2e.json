@@ -1,0 +1,18 @@
+{
+  "id": "a3950805-7da4-48be-996d-0ffba6cd5a2e",
+  "topic": "Turtles",
+  "questionCount": 4,
+  "status": "active",
+  "transcript": [
+    {
+      "question": "To begin, what does Turtles mean to you, and why does it matter?",
+      "answer": "are animals",
+      "answeredAt": "2026-08-20T09:50:11.999Z"
+    }
+  ],
+  "summary": null,
+  "createdAt": "2026-08-20T09:49:50.975Z",
+  "completedAt": null,
+  "currentQuestion": "You mentioned animals. Can you share a concrete example that shows its impact?",
+  "modelMode": "fallback"
+}

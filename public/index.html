@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A thoughtful AI interviewer for exploring any topic.">
+  <title>AI Interviewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <div class="status"><span class="status-dot"></span><span id="modeLabel">Checking model</span></div>
+  </header>
+
+  <main>
+    <section id="startView" class="view start-view">
+      <div class="eyebrow">AI-guided conversations</div>
+      <h1>Explore a topic.<br><em>Find the signal.</em></h1>
+      <p class="lead">A focused, one-on-one interview that listens to your answers, follows what matters, and turns the conversation into a clear summary.</p>
+
+      <form id="startForm" class="start-card">
+        <label for="topic">What should we talk about?</label>
+        <div class="topic-row">
+          <input id="topic" name="topic" maxlength="120" autocomplete="off" placeholder="e.g. AI in the workplace" required>
+          <button class="primary-button" type="submit"><span>Begin interview</span><span aria-hidden="true">&#8594;</span></button>
+        </div>
+        <div class="form-footer">
+          <fieldset>
+            <legend>Conversation length</legend>
+            <label class="count-option"><input type="radio" name="questionCount" value="3"><span>3</span></label>
+            <label class="count-option"><input type="radio" name="questionCount" value="4" checked><span>4</span></label>
+            <label class="count-option"><input type="radio" name="questionCount" value="5"><span>5</span></label>
+          </fieldset>
+          <p>About 3–5 minutes</p>
+        </div>
+        <p id="startError" class="error" role="alert"></p>
+      </form>
+
+      <div class="suggestions" aria-label="Suggested topics">
+        <span>Try a topic</span>
+        <button type="button" data-topic="AI in the workplace">AI in the workplace</button>
+        <button type="button" data-topic="Productivity tools">Productivity tools</button>
+        <button type="button" data-topic="The future of scientific research">Scientific research</button>
+      </div>
+    </section>
+
+    <section id="interviewView" class="view interview-view" hidden>
+      <div class="interview-topline">
+        <button id="exitButton" class="text-button" type="button">&#8592; Exit</button>
+        <div class="topic-pill" id="topicPill"></div>
+        <div class="progress-label"><span id="progressText"></span><div class="progress-track"><div id="progressBar"></div></div></div>
+      </div>
+      <div class="conversation-shell">
+        <article>
+          <div class="question-number" id="questionNumber"></div>
+          <h2 id="questionText"></h2>
+          <form id="answerForm">
+            <label for="answer">Your response</label>
+            <textarea id="answer" maxlength="4000" rows="7" placeholder="Share what comes to mind. There are no right answers." required></textarea>
+            <div class="answer-footer"><span id="charCount">0 / 4000</span><button class="primary-button" type="submit"><span>Continue</span><span aria-hidden="true">&#8594;</span></button></div>
+            <p id="answerError" class="error" role="alert"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section id="summaryView" class="view summary-view" hidden>
+      <div class="summary-heading"><div class="eyebrow">Conversation complete</div><h1>Your perspective,<br><em>distilled.</em></h1><p id="summaryMeta"></p></div>
+      <div class="summary-grid">
+        <section class="summary-card overview-card"><span class="card-label">Overview</span><p id="overview"></p><div class="sentiment"><span>Overall tone</span><strong id="sentiment"></strong></div></section>
+        <section class="summary-card"><span class="card-label">Key themes</span><div id="themes" class="theme-list"></div></section>
+        <section class="summary-card key-card"><span class="card-label">What you said</span><ol id="keyPoints"></ol></section>
+        <section class="summary-card"><span class="card-label">Keywords</span><div id="keywords" class="keyword-cloud"></div></section>
+      </div>
+      <div class="summary-actions"><button id="downloadButton" class="secondary-button" type="button">Download JSON</button><button id="restartButton" class="primary-button" type="button"><span>Start another</span><span>&#8594;</span></button></div>
+    </section>
+  </main>
+
+  <div id="loading" class="loading" hidden><div class="loader"></div><p id="loadingText">Thinking about your response...</p></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
